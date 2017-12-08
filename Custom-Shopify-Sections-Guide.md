@@ -188,6 +188,6 @@ div.boss p {
 
 
 
-Congradulations.
+Congratulations.
 
 I'll update a bit later with an advanced continuation of this topic.
