@@ -41,7 +41,6 @@ Ideally you should be able to see a blank file with some basic code that Shopify
 
 {% javascript %}
 {% endjavascript %}
-
 ```
 
 ### Understanding What's Going On
@@ -69,7 +68,7 @@ The order of those elements doesn't matter as far as I know but good web-dev 101
    ```scss
    {% stylesheet %}
    div.boss p {
-       Color: pink;
+       color: pink;
    }
    {% endstylesheet %}
    ```
