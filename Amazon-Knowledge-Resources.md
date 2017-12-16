@@ -1,0 +1,1 @@
+[4 Important Things to Know About Amazon Product Image Requirements](https://www.clippingpathindia.com/blog/2017/04/25/4-important-things-to-know-about-amazon-product-image-requirements/)
